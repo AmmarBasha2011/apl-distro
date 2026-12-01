@@ -1,0 +1,20 @@
+{
+  "name": "distro",
+  "package": "distro",
+  "version": "1.0.0",
+  "title": "مكتبة distro — توزيعة لينكس للغة APL",
+  "description": "توزيعة لينكس. كلمات عربية للغة APL تلف حزمة distro.",
+  "entry": "distro_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "distro"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "distro"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-distro"
+}
