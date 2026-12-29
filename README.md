@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة distro للغة APL
 
 توزيعة لينكس. كلمات عربية للغة APL تلف حزمة Python الحقيقية `distro`.
